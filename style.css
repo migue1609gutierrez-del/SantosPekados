@@ -1,0 +1,303 @@
+/* Colores: Crema (#F8F7F3), Rosa Suave (#D8BFD8), Marrón Cálido (#6B4423), Acento Oro (#D4AF37) */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif; /* Usamos la fuente moderna que tenías abajo */
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #F8F7F3; /* Mantengo tu crema */
+    color: #333;
+    scroll-behavior: smooth;
+}
+
+.container {
+    width: 85%;
+    max-width: 1200px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: #D8BFD8;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #6B4423;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* Header y Navegación */
+header {
+    background: #fff;
+    padding: 1rem 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    margin: 0;
+    color: #6B4423;
+    font-size: 2.5rem;
+    font-family: 'Playfair Display', serif;
+}
+
+nav ul {
+    display: flex;
+}
+
+nav ul li a {
+    margin-left: 25px;
+    font-weight: bold;
+    color: #6B4423;
+    padding: 5px 10px;
+}
+
+nav ul li a:hover {
+    color: #D4AF37;
+    border-bottom: 2px solid #D4AF37;
+}
+
+/* Sección Hero */
+.hero {
+    height: 100vh;
+    width: 100%;
+    background-image: url('https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?q=80&w=1887&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    text-align: center;
+    color: white;
+}
+
+.hero::before, .overlay {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.hero-content, .hero .container {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+    padding: 20px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 4rem;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    color: #d4af37; 
+    text-transform: uppercase;
+}
+
+/* Sección Registro / Contacto (Integración Solicitada) */
+.contact-section {
+    padding: 4rem 0;
+    background-color: #fff; /* Blanco para que resalte sobre el fondo crema */
+    max-width: 500px;
+    margin: 50px auto;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    border-top: 5px solid #D4AF37; /* Detalle en Oro */
+}
+
+#registroForm, #loginForm {
+    display: flex;
+    flex-direction: column;
+    padding: 0 40px;
+}
+
+#registroForm label, #loginForm label {
+    font-weight: bold;
+    color: #6B4423;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+#registroForm input, #loginForm input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #D8BFD8;
+    border-radius: 8px;
+    background-color: #F8F7F3;
+    font-family: inherit;
+}
+
+#registroForm input:focus {
+    outline: none;
+    border-color: #D4AF37;
+    background-color: #fff;
+}
+
+/* Botones */
+.cta-button, .btn {
+    display: inline-block;
+    background: #D4AF37;
+    color: #6B4423;
+    padding: 12px 25px;
+    border-radius: 50px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    border: none;
+    cursor: pointer;
+    margin-top: 2rem;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.cta-button:hover, .btn:hover {
+    background: #6B4423;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+/* Sección Menú e Items */
+/* --- Sección Menú (CORREGIDA) --- */
+
+.menu-section {
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.menu-items {
+    display: grid; /* Activa la cuadrícula */
+    /* Crea columnas de al menos 280px que se ajustan solas al ancho disponible */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+    gap: 2rem; /* Espacio entre tarjetas */
+    padding: 20px 0;
+}
+
+.item {
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 20px rgba(107, 68, 35, 0.15);
+}
+
+.item img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 1.5rem;
+}
+
+.item h4 {
+    color: #6B4423; /* Marrón Cálido */
+    font-size: 1.4rem;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 0.5rem;
+}
+
+.item p {
+    font-size: 0.95rem;
+    color: #666;
+    margin-bottom: 1rem;
+}
+
+/* Footer */
+footer {
+    background: #6B4423;
+    color: white;
+    text-align: center;
+    padding: 3rem 0;
+    margin-top: 2rem;
+}
+
+/* Adaptación para celulares */
+@media (max-width: 768px) {
+    h1 { font-size: 2.5rem; }
+    .hero h2 { font-size: 2.5rem; }
+    .container { width: 90%; }
+}
+#tablaUsuarios th, #tablaUsuarios td {
+    border: 1px solid #f3f0ec;
+}
+
+#tablaUsuarios tr:nth-child(even) {
+    background-color: #F8F7F3;
+}
+
+#tablaUsuarios tr:hover {
+    background-color: #fcfaf7;
+}
+.auth-container {
+    max-width: 400px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.tab-buttons {
+    display: flex;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.tab-buttons button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-weight: bold;
+    color: #888;
+}
+
+.tab-buttons button.active {
+    color: #d4a373; /* Color de tu marca */
+    border-bottom: 2px solid #d4a373;
+}
+
+.auth-section h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.mensaje {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 0.9rem;
+}

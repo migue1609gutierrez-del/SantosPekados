@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Admin - Santos Pekados</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">Santos Pekados</h1>
+            <nav>
+                <ul>
+                    <li><a href="menu.html">Ir al Menú</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="menu-section">
+            <h3>Lista de Pecadores Registrados</h3>
+            <p style="margin-bottom: 20px; color: #6B4423;">Gestión de usuarios de la comunidad.</p>
+            
+            <div id="tablaUsuariosContainer" style="overflow-x: auto;">
+                <table id="tablaUsuarios" style="width: 100%; border-collapse: collapse; background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+                    <thead style="background-color: #6B4423; color: white;">
+                        <tr>
+                            <th style="padding: 15px;">Usuario</th>
+                            <th style="padding: 15px;">Correo</th>
+                            <th style="padding: 15px;">Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="listaUsuariosBody" style="text-align: center; color: #333;">
+                        </tbody>
+                </table>
+            </div>
+            
+            <button onclick="borrarTodo()" class="cta-button" style="margin-top: 30px; background: #c0392b; color: white;">Limpiar Base de Datos</button>
+        </section>
+    </main>
+
+    <script src="admin.js"></script>
+</body>
+</html>

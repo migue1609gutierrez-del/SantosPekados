@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acceso - Santos Pekados</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">Santos Pekados</h1>
+            <nav><ul><li><a href="menu.html">Volver al menú</a></li></ul></nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="auth-container">
+            <div class="tab-buttons">
+                <button onclick="showTab('login')" id="tabLogin" class="active">Iniciar Sesión</button>
+                <button onclick="showTab('registro')" id="tabRegistro">Registrarse</button>
+            </div>
+
+            <section id="section-login" class="auth-section">
+                <h3>¡Qué bueno verte!</h3>
+                <form id="loginForm">
+                    <label for="loginEmail">Correo Electrónico:</label>
+                    <input type="email" id="loginEmail" required>
+                    <label for="loginPassword">Contraseña:</label>
+                    <input type="password" id="loginPassword" required>
+                    <button type="submit" class="cta-button">Entrar</button>
+                </form>
+                <div id="mensajeLogin" class="mensaje"></div>
+            </section>
+
+            <section id="section-registro" class="auth-section" style="display: none;">
+                <h3>Crea tu Cuenta</h3>
+                <form id="registroForm">
+                    <label for="newUsername">Nombre de Usuario:</label>
+                    <input type="text" id="newUsername" required>
+                    <label for="newEmail">Correo Electrónico:</label>
+                    <input type="email" id="newEmail" required>
+                    <label for="newPassword">Contraseña:</label>
+                    <input type="password" id="newPassword" required>
+                    <button type="submit" class="cta-button">Registrarme</button>
+                </form>
+                <div id="mensajeRegistro" class="mensaje"></div>
+            </section>
+        </div>
+    </main>
+
+    <script src="data.js"></script>
+</body>
+</html>
